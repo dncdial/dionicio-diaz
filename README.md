@@ -1,4 +1,4 @@
-# Finance Data Analyzer
+# Yfinance scripts
 
 A Python-based command-line tool for fetching, analyzing, and filtering fundamental stock data for the S&P 500 and individual equities. 
 

@@ -6,7 +6,7 @@ from undervalued_stocks import buscar_acciones_infravaloradas
 
 def main():
     while True:
-        print("\n--- Finance Data Analyzer ---")
+        print("\n--- Yfinance scripts ---")
         print("1. Get all tickers in SP500 and save in tickers.csv")
         print("2. Get fundamental data for an individual stock")
         print("3. Scan entire S&P 500 for fundamental data (takes time)")
