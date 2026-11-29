@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data Analyst Portfolio & Curriculum - Turning complex datasets into actionable business intelligence, predictive insights, and executive dashboards.">
+  <meta name="author" content="Data Analyst Portfolio">
+  <title>Data Analyst Portfolio & Curriculum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       Navigation Bar
+       ========================================================================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>Alex Rivera</span>
+        <span class="brand-badge">Data Analyst</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Curriculum</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">
+          Hire Me
+        </a>
+        <a href="#experience" class="btn btn-secondary btn-sm" title="View Curriculum & Resume">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          CV / Resume
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         Hero Section
+         ========================================================================= -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Hero Text & Value Proposition -->
+        <div class="hero-content">
+          <div class="hero-status-pill">
+            <span class="status-indicator"></span>
+            Available for Analytics Roles & Consulting
+          </div>
+
+          <h1 class="hero-title">
+            Transforming Complex Data into <span class="highlight">Decisive Growth</span>
+          </h1>
+
+          <p class="hero-description">
+            Hi, I'm <strong>Alex Rivera</strong>. I specialize in bridging the gap between raw data warehouses and high-stakes executive decisions. With expertise in advanced SQL, Python statistical modeling, and interactive BI storytelling, I build analytical pipelines that drive measurable revenue.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              View Case Studies
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Get in Touch
+            </a>
+          </div>
+
+          <div class="hero-tech-stack">
+            <div class="hero-tags-title">Core Tooling</div>
+            <div class="hero-tech-pills">
+              <span class="tech-pill">SQL (PostgreSQL / BigQuery)</span>
+              <span class="tech-pill">Python (Pandas / Scikit-Learn)</span>
+              <span class="tech-pill">Tableau</span>
+              <span class="tech-pill">Power BI</span>
+              <span class="tech-pill">dbt</span>
+              <span class="tech-pill">A/B Testing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Mock Data Analyst Dashboard Card -->
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="card-header-bar">
+              <div class="card-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="card-title-badge">ANALYTICS_MONITOR // v3.2</span>
+            </div>
+
+            <!-- KPI Row -->
+            <div class="kpi-row">
+              <div class="kpi-box">
+                <div class="kpi-label">Identified Cost Savings</div>
+                <div class="kpi-value">
+                  $3.4M <span class="kpi-diff">▲ +24%</span>
+                </div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-label">Retention Lift</div>
+                <div class="kpi-value">
+                  14.2% <span class="kpi-diff">▲ +3.8%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mock Chart -->
+            <div class="chart-container">
+              <div class="chart-header">
+                <span>Monthly Cohort LTV vs. Churn Rate</span>
+                <span>Active Model: XGBoost</span>
+              </div>
+              <div class="bar-chart-mock">
+                <div class="chart-bar-group">
+                  <div class="bar" style="height: 40%;"></div>
+                  <span class="bar-label">Q1</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="bar" style="height: 55%;"></div>
+                  <span class="bar-label">Q2</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="bar" style="height: 70%;"></div>
+                  <span class="bar-label">Q3</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="bar bar-active" style="height: 95%;"></div>
+                  <span class="bar-label">Q4</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Terminal status snippet -->
+            <div class="terminal-line">
+              <span class="terminal-prompt">&gt;</span>
+              <span>QUERY OK: 14.8M records scanned in 0.42s (Cost: $0.00)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Key Metrics Banner
+         ========================================================================= -->
+    <div class="metrics-banner">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <span class="metric-number">5+</span>
+          <span class="metric-label">Years of Commercial Data Analytics Experience</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-number">60+</span>
+          <span class="metric-label">Executive Dashboards & Production Pipelines</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-number">$3.4M+</span>
+          <span class="metric-label">Quantified Revenue Impact & Cost Reductions</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-number">99.8%</span>
+          <span class="metric-label">Data Accuracy & Pipeline SLA Compliance</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         About Section
+         ========================================================================= -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">About Me</div>
+          <h2 class="section-title">Data-Driven Problem Solver</h2>
+          <p class="section-subtitle">
+            I don't just query tables; I uncover the narrative behind the numbers to unlock competitive advantage and solve high-friction operational bottlenecks.
+          </p>
+        </div>
+
+        <div style="max-width: 840px; margin: 0 auto; color: #cbd5e1; font-size: 1.05rem; line-height: 1.8;">
+          <p style="margin-bottom: 1.5rem;">
+            With a background in quantitative analysis and economics, I partner with Product, Finance, Marketing, and Engineering teams to transform fragmented data silos into unified, automated business intelligence ecosystems.
+          </p>
+          <p>
+            Whether designing statistical A/B test experiments, architecting dimensional data models in Snowflake, or delivering interactive executive dashboards in Tableau, my focus is consistently on <strong>measurable business outcomes</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Technical Skills & Competencies
+         ========================================================================= -->
+    <section id="skills" style="background: rgba(17, 24, 39, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Skill Set</div>
+          <h2 class="section-title">Technical Competencies</h2>
+          <p class="section-subtitle">
+            A comprehensive analytical toolkit spanning data extraction, engineering, statistical analysis, and visual storytelling.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Category 1 -->
+          <div class="skill-category-card">
+            <div class="category-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3 class="category-title">SQL & Data Warehousing</h3>
+            <p class="category-desc">Complex queries, window functions, CTEs, performance tuning, and dimensional modeling.</p>
+            <div class="skill-tags">
+              <span class="skill-badge featured">PostgreSQL</span>
+              <span class="skill-badge featured">Google BigQuery</span>
+              <span class="skill-badge featured">Snowflake</span>
+              <span class="skill-badge">dbt</span>
+              <span class="skill-badge">MySQL</span>
+              <span class="skill-badge">ETL / ELT</span>
+            </div>
+          </div>
+
+          <!-- Skill Category 2 -->
+          <div class="skill-category-card">
+            <div class="category-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="category-title">Programming & Modeling</h3>
+            <p class="category-desc">Exploratory data analysis, automated data pipelines, predictive models, and scripting.</p>
+            <div class="skill-tags">
+              <span class="skill-badge featured">Python</span>
+              <span class="skill-badge featured">Pandas & NumPy</span>
+              <span class="skill-badge">Scikit-Learn</span>
+              <span class="skill-badge">R (ggplot2)</span>
+              <span class="skill-badge">Jupyter</span>
+              <span class="skill-badge">Git / GitHub</span>
+            </div>
+          </div>
+
+          <!-- Skill Category 3 -->
+          <div class="skill-category-card">
+            <div class="category-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="category-title">BI & Visualization</h3>
+            <p class="category-desc">Designing intuitive, human-centered dashboards that make key metrics instantly actionable.</p>
+            <div class="skill-tags">
+              <span class="skill-badge featured">Tableau Desktop & Server</span>
+              <span class="skill-badge featured">Power BI (DAX)</span>
+              <span class="skill-badge">Looker Studio</span>
+              <span class="skill-badge">Metabase</span>
+              <span class="skill-badge">Plotly / Seaborn</span>
+            </div>
+          </div>
+
+          <!-- Skill Category 4 -->
+          <div class="skill-category-card">
+            <div class="category-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M16 12l-4-4-4 4M12 16V8"></path>
+              </svg>
+            </div>
+            <h3 class="category-title">Analytics & Strategy</h3>
+            <p class="category-desc">Translating ambiguous questions into rigorous experiments and statistical answers.</p>
+            <div class="skill-tags">
+              <span class="skill-badge featured">A/B Hypothesis Testing</span>
+              <span class="skill-badge">Cohort Analysis</span>
+              <span class="skill-badge">Customer Lifetime Value (CLV)</span>
+              <span class="skill-badge">Churn Modeling</span>
+              <span class="skill-badge">Linear & Logistic Regression</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Featured Projects / Case Studies
+         ========================================================================= -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Portfolio Work</div>
+          <h2 class="section-title">Featured Case Studies</h2>
+          <p class="section-subtitle">
+            Deep-dive projects demonstrating full-cycle data analysis from exploratory problem framing to bottom-line ROI.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div>
+              <div class="project-category">Predictive Analytics & Retention</div>
+              <h3 class="project-title">SaaS Customer Churn Early-Warning System</h3>
+              <p class="project-description">
+                Analyzed 2.4M user telemetry events to diagnose leading indicators of subscription cancellations. Built a supervised classification model with automated alerts triggered inside HubSpot & Slack.
+              </p>
+              
+              <div class="impact-highlight">
+                <svg class="impact-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+                <div class="impact-text">
+                  Decreased annual logo churn by <strong>14.2%</strong> and preserved <strong>$820,000+ in Annual Recurring Revenue (ARR)</strong> within the first two quarters.
+                </div>
+              </div>
+
+              <div class="project-tools">
+                <span class="tool-tag">Python (Pandas, Scikit-Learn)</span>
+                <span class="tool-tag">PostgreSQL</span>
+                <span class="tool-tag">Tableau</span>
+                <span class="tool-tag">FastAPI</span>
+              </div>
+            </div>
+
+            <div class="project-links">
+              <a href="#contact" class="btn btn-primary btn-sm">Read Case Study</a>
+              <a href="#contact" class="btn btn-secondary btn-sm">View SQL & Code</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div>
+              <div class="project-category">Conversion & Attribution</div>
+              <h3 class="project-title">E-Commerce Multi-Touch Funnel Optimization</h3>
+              <p class="project-description">
+                Integrated Google Analytics 4, Shopify transactional logs, and ad network spend into BigQuery. Built custom Markov-chain attribution models and identified critical drop-off in multi-currency checkout.
+              </p>
+
+              <div class="impact-highlight">
+                <svg class="impact-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+                <div class="impact-text">
+                  Reallocated $450K in inefficient paid ad spend, lifting overall marketing blended ROAS from <strong>2.8x to 4.1x</strong>.
+                </div>
+              </div>
+
+              <div class="project-tools">
+                <span class="tool-tag">Google BigQuery</span>
+                <span class="tool-tag">SQL Window Functions</span>
+                <span class="tool-tag">Looker Studio</span>
+                <span class="tool-tag">dbt Core</span>
+              </div>
+            </div>
+
+            <div class="project-links">
+              <a href="#contact" class="btn btn-primary btn-sm">Read Case Study</a>
+              <a href="#contact" class="btn btn-secondary btn-sm">Live Dashboard</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div>
+              <div class="project-category">Supply Chain & Operations</div>
+              <h3 class="project-title">Automated Inventory Health & Demand Forecasting</h3>
+              <p class="project-description">
+                Constructed an automated replenishment model for a multi-warehouse distributor. Integrated lead times, supplier variance, and seasonal demand fluctuations using ARIMA time series forecasting.
+              </p>
+
+              <div class="impact-highlight">
+                <svg class="impact-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 14 14"></polyline>
+                </svg>
+                <div class="impact-text">
+                  Eliminated <strong>28% of stockout events</strong> while cutting dead inventory carrying costs by <strong>$340,000 annually</strong>.
+                </div>
+              </div>
+
+              <div class="project-tools">
+                <span class="tool-tag">Python (Statsmodels / Prophet)</span>
+                <span class="tool-tag">Power BI (DAX)</span>
+                <span class="tool-tag">Snowflake</span>
+              </div>
+            </div>
+
+            <div class="project-links">
+              <a href="#contact" class="btn btn-primary btn-sm">Read Case Study</a>
+              <a href="#contact" class="btn btn-secondary btn-sm">View Model Repo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Curriculum Vitae / Experience & Education
+         ========================================================================= -->
+    <section id="experience" style="background: rgba(17, 24, 39, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Career History</div>
+          <h2 class="section-title">Curriculum Vitae</h2>
+          <p class="section-subtitle">
+            A chronological progression of driving analytics maturity, mentoring analysts, and delivering enterprise impact.
+          </p>
+        </div>
+
+        <div class="curriculum-layout">
+          <!-- Left Column: Experience Timeline -->
+          <div class="timeline">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-date">2023 — PRESENT</span>
+              <h3 class="timeline-role">Lead / Senior Data Analyst</h3>
+              <div class="timeline-company">OmniMetrics SaaS • San Francisco, CA (Remote)</div>
+              <ul class="timeline-bullets">
+                <li>Architected the corporate centralized KPI reporting layer across 18 business units in Snowflake, standardizing metrics for ARR, NRR, and customer CAC.</li>
+                <li>Spearheaded cohort retention experiments leading to product onboarding revamps that <strong>boosted day-30 user retention by 8.4%</strong>.</li>
+                <li>Mentored a team of 4 junior analysts in advanced SQL query optimization, review standards, and data modeling best practices.</li>
+              </ul>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-date">2021 — 2023</span>
+              <h3 class="timeline-role">Data & BI Analyst</h3>
+              <div class="timeline-company">Global Commerce Group • New York, NY</div>
+              <ul class="timeline-bullets">
+                <li>Designed, published, and maintained 25+ self-service Tableau dashboards utilized daily by C-suite executives and category merchandisers.</li>
+                <li>Automated weekly vendor performance reports using Python and PostgreSQL, eliminating 14 hours of manual spreadsheet compiling per week.</li>
+                <li>Partnered with marketing to conduct <strong>40+ A/B hypothesis tests</strong>, unlocking $1.2M in annualized revenue lift.</li>
+              </ul>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-date">2019 — 2021</span>
+              <h3 class="timeline-role">Junior Business Intelligence Analyst</h3>
+              <div class="timeline-company">Apex Analytics Solutions • Chicago, IL</div>
+              <ul class="timeline-bullets">
+                <li>Wrote and optimized complex SQL queries and ETL scripts to ingest legacy database dumps into clean relational schemas.</li>
+                <li>Formulated diagnostic dashboards in Power BI to monitor logistics cycle times and delivery SLA compliance.</li>
+                <li>Authored technical data dictionary documentation adopted company-wide for data governance and onboarding.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: Education & Certifications -->
+          <div class="curriculum-sidebar">
+            <!-- Education Card -->
+            <div class="side-card">
+              <h3 class="side-card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-cyan);">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                Education
+              </h3>
+              <div class="cert-item">
+                <div class="cert-title">B.S. in Economics & Data Science</div>
+                <div class="cert-issuer">
+                  <span>State University</span>
+                  <span>2015 — 2019</span>
+                </div>
+                <p style="font-size: 0.8125rem; color: #9ca3af; margin-top: 0.4rem;">
+                  Emphasis on Econometrics, Applied Statistical Analysis, and Regression Modeling. Magna Cum Laude.
+                </p>
+              </div>
+            </div>
+
+            <!-- Certifications Card -->
+            <div class="side-card">
+              <h3 class="side-card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-cyan);">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+                Industry Certifications
+              </h3>
+
+              <div class="cert-item">
+                <div class="cert-title">Google Advanced Data Analytics Professional</div>
+                <div class="cert-issuer">
+                  <span>Google / Coursera</span>
+                  <span>Verified Credential</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-title">AWS Certified Data Analytics — Specialty</div>
+                <div class="cert-issuer">
+                  <span>Amazon Web Services</span>
+                  <span>Active</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-title">Tableau Certified Data Analyst</div>
+                <div class="cert-issuer">
+                  <span>Salesforce / Tableau</span>
+                  <span>Active</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-title">dbt Certified Developer</div>
+                <div class="cert-issuer">
+                  <span>dbt Labs</span>
+                  <span>Active</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Printable CV CTA -->
+            <div style="text-align: center; margin-top: 1rem;">
+              <button onclick="window.print()" class="btn btn-outline-cyan" style="width: 100%;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                  <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+                Print / Save CV as PDF
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Contact & Connect Section
+         ========================================================================= -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Let's Connect</div>
+          <h2 class="section-title">Start a Conversation</h2>
+          <p class="section-subtitle">
+            Looking for a Data Analyst to unlock clarity from your data, lead a critical BI overhaul, or build predictive models? Let's talk.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Channels -->
+          <div class="contact-info">
+            <a href="mailto:alex.rivera.analyst@example.com" class="contact-channel-card">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="channel-label">Email Directly</div>
+                <div class="channel-val">alex.rivera.analyst@example.com</div>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="channel-label">LinkedIn Profile</div>
+                <div class="channel-val">linkedin.com/in/alexrivera-data</div>
+              </div>
+            </a>
+
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="channel-label">GitHub Repositories</div>
+                <div class="channel-val">github.com/alexrivera-analytics</div>
+              </div>
+            </a>
+
+            <a href="https://kaggle.com" target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4v16h4V14l4 6h5l-5.5-8L17 4h-5l-4 6V4H4z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="channel-label">Kaggle Competitions</div>
+                <div class="channel-val">kaggle.com/alexriveradata</div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Contact Form UI -->
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out! This message placeholder is working.');">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" class="form-input" placeholder="sarah@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="topic" class="form-label">Inquiry Type</label>
+              <input type="text" id="topic" class="form-input" placeholder="Full-time role, contract, consulting, or project inquiry">
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Project Details or Message</label>
+              <textarea id="message" class="form-textarea" placeholder="Tell me about your team, current analytics challenges, or project scope..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       Footer
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <p>&copy; 2026 Alex Rivera. All rights reserved.</p>
+        <p class="footer-quote">"Data is only as valuable as the decisions it empowers."</p>
+      </div>
+
+      <div>
+        <a href="#hero" class="back-to-top">
+          Back to Top
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
